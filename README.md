@@ -13,6 +13,7 @@ A short introduction to the questions, results and methods behind my work.
 | --- | --- |
 | [Building representation and noise mapping](https://github.com/HenryB-GIS/msc-thesis-noise-mapping) | My MSc research in Graz: LiDAR-derived building reconstruction, matched acoustic models and careful interpretation of local differences. Research documentation and a link to the full thesis. |
 | [Styria's remotest point](https://github.com/HenryB-GIS/Remotest_Point) · [Interactive map](https://henryb-gis.github.io/Remotest_Point/) | A statewide spatial search, reproducible Python workflow and sensitivity to how forestry roads are defined. AI-assisted implementation. |
+| [St Andrews bus stops](https://github.com/HenryB-GIS/st-andrews-bus-map) · [Interactive map](https://henryb-gis.github.io/st-andrews-bus-map/) | A searchable Leaflet map of 121 historical stops, with checks against archived NaPTAN records and clear source attribution. AI-assisted portfolio revision. |
 | [Evidence-grounded technical guidance](https://github.com/HenryB-GIS/AI-tutor-workflow) | A documented private prototype: practical geospatial learning, requirements, source review and acceptance testing, with substantial AI implementation assistance. |
 
 ## Skills and approach
