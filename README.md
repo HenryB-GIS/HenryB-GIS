@@ -1,6 +1,6 @@
 # Henry Briscoe
 
-**Geographer · MSc (CE) Geoinformatics, with distinction · Graz, Austria**
+**Geographer · MSc (CE) Geoinformatics, with distinction**
 
 I use spatial data to investigate practical questions, test assumptions and explain what the results can support. I'm moving from teaching into applied spatial analysis and geospatial data engineering, with a particular interest in data quality, modelling and reproducible workflows.
 
