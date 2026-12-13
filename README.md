@@ -6,7 +6,8 @@ I use spatial data to investigate practical questions, test assumptions and expl
 
 ## Start here
 
-**[Explore my geospatial portfolio →](https://henryb-gis.github.io/)**  
+**[Explore my geospatial portfolio →](https://henryb-gis.github.io/)** · **[Portfolio auf Deutsch →](https://henryb-gis.github.io/de/)**
+
 Try the [Styria map](https://henryb-gis.github.io/Remotest_Point/), [3D LiDAR viewer](https://henryb-gis.github.io/lidar-inspection-web/) or [St Andrews bus map](https://henryb-gis.github.io/st-andrews-bus-map/) directly in your browser.
 
 | Project | What you can explore |
